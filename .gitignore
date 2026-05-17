@@ -1,0 +1,120 @@
+# Git Ignore File for SafeVault Project
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+.DS_Store
+
+# Visual Studio
+.vs/
+.vscode/
+bin/
+obj/
+*.sln.docstates
+*.userprefs
+*.user
+*.suo
+*.sln
+
+# Build Results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+
+# Build Output
+*.o
+*.a
+*.lib
+*.dll
+*.exe
+*.out
+*.app
+*.pdb
+
+# Test Results
+TestResults/
+*.trx
+*.coverage
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# .NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+.dotnet/
+
+# Runtime Configuration
+appsettings.local.json
+appsettings.Development.json
+appsettings.Production.json
+
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# Logs
+logs/
+*.log
+
+# Runtime
+.runtimeconfig.json
+.runtimeconfig.dev.json
+
+# Temporary Files
+temp/
+tmp/
+Temp/
+Tmp/
+
+# Security - Don't commit sensitive data
+secrets/
+*.key
+*.pem
+*.pfx
+
+# OS Specific
+Thumbs.db
+.DS_Store
+
+# Rider
+.idea/
+*.sln.iml
+
+# Other
+.vscode/launch.json
+.vscode/settings.json
+
+# Node modules (if using any frontend tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python (if using any Python tools)
+*.pyc
+__pycache__/
+.Python
